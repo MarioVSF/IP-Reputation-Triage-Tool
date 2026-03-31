@@ -1,0 +1,14 @@
+# Entornos virtuales (No se suben, pesan mucho)
+.venv/
+env/
+venv/
+
+# Configuración de Visual Studio Code (Privado de tu PC)
+.vscode/
+
+# Reportes generados (Son evidencias locales, no del código)
+reporte_triaje_*.csv
+
+# Archivos temporales de Python
+__pycache__/
+*.py[cod]
